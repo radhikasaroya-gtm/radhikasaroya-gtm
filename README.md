@@ -9,4 +9,4 @@ I build AI workflows for go-to-market teams: finding the right accounts, scoring
 
 **Tools:** Clay · Make · n8n · Apify · Claude · Gemini · Google Sheets · REST APIs and webhooks
 
-[LinkedIn]((https://www.linkedin.com/in/radhika-s-0b7160247/))
+[LinkedIn](https://www.linkedin.com/in/radhika-s-0b7160247/)
